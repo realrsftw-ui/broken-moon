@@ -1,5 +1,5 @@
 // Keeps a copy of the game on the device: starts fast and works offline. The page itself is always asked for first, so updates come at the next start.
-const CORE = ["./","app.f19521ab2f.js","style.e8128306e4.css","alegreya-sans-latin-500-normal.woff2","alegreya-sans-latin-700-normal.woff2","alegreya-sans-latin-800-normal.woff2","marcellus-latin-400-normal.woff2"], MEDIA = 'f/62ef1ba3a4/', at = x => new URL(x, registration.scope).href, KEEP = CORE.map(at);
+const CORE = ["./","app.167fc90e9a.js","style.abe827e7ec.css","alegreya-sans-latin-500-normal.woff2","alegreya-sans-latin-700-normal.woff2","alegreya-sans-latin-800-normal.woff2","marcellus-latin-400-normal.woff2"], MEDIA = 'f/62ef1ba3a4/', at = x => new URL(x, registration.scope).href, KEEP = CORE.map(at);
 addEventListener('install', e => e.waitUntil(caches.open('bm').then(c => c.addAll(CORE)).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil((async () => { const c = await caches.open('bm'); for (const r of await c.keys()) if (!KEEP.includes(r.url) && !r.url.startsWith(at(MEDIA))) await c.delete(r); await clients.claim(); })()));
 addEventListener('fetch', e => { const r = e.request, u = r.url.split(/[?#]/)[0]; if (r.method !== 'GET' || !u.startsWith(registration.scope)) return;
