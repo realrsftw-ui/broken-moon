@@ -1,1 +1,13 @@
-{"letters":[]}
+{
+ "letters": [
+  {
+   "id": "2027-new-year",
+   "title": "Happy New Year!",
+   "text": "Happy new year bitchez!\n\n/ Ricky the king",
+   "gift": {
+    "blue": 5
+   },
+   "at": "2026-12-31T20:18:06.786Z"
+  }
+ ]
+}
